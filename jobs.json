@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T03:05:36.749540+00:00",
+ "updated": "2026-11-29T01:50:44.652915+00:00",
  "source": "https://portal.careers.hsbc.com",
  "jobs": [
   {
@@ -33,28 +33,6 @@
    "posted": "2026-11-26",
    "matched": [
     "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-11-28"
-  },
-  {
-   "id": 563774612695132,
-   "title": "Fund Administrator",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612695132",
-   "location": "Bangalore, Karnataka, India",
-   "city": "Bangalore",
-   "country": "India",
-   "region": "APAC",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-11-25",
-   "matched": [
-    "custody",
-    "fund accounting",
-    "MSS",
-    "Securities Services",
-    "fund services",
-    "capital markets"
    ],
    "senior": false,
    "first_seen": "2026-11-28"
@@ -127,24 +105,6 @@
    ],
    "senior": false,
    "first_seen": "2026-11-25"
-  },
-  {
-   "id": 563774612689429,
-   "title": "Assistant Manager Operations - Fund Accounting",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612689429",
-   "location": "Kolkata, West Bengal, India",
-   "city": "Kolkata",
-   "country": "India",
-   "region": "APAC",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-11-24",
-   "matched": [
-    "fund accounting",
-    "Securities Services"
-   ],
-   "senior": false,
-   "first_seen": "2026-11-27"
   },
   {
    "id": 563774612689009,
@@ -1596,24 +1556,6 @@
    "first_seen": "2026-10-30"
   },
   {
-   "id": 563774612559778,
-   "title": "Analyst, Institutional Client Group",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612559778",
-   "location": "New York, New York, United States",
-   "city": "New York",
-   "country": "United States",
-   "region": "Americas",
-   "department": "Commercial Banking",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-10-29",
-   "matched": [
-    "Securities Services",
-    "capital markets"
-   ],
-   "senior": false,
-   "first_seen": "2026-11-09"
-  },
-  {
    "id": 563774612558631,
    "title": "Technology Application Development Specialist, IT",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612558631",
@@ -2347,40 +2289,6 @@
    "first_seen": "2026-10-16"
   },
   {
-   "id": 563774612377287,
-   "title": "eTrading Engineering Lead",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612377287",
-   "location": "Toronto, Ontario, Canada",
-   "city": "Toronto",
-   "country": "Canada",
-   "region": "Americas",
-   "department": "Technology",
-   "unit": "GCIO",
-   "posted": "2026-09-29",
-   "matched": [
-    "Securities Services"
-   ],
-   "senior": false,
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": 563774612377289,
-   "title": "eTrading Full Stack Engineering - Compute",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612377289",
-   "location": "Toronto, Ontario, Canada",
-   "city": "Toronto",
-   "country": "Canada",
-   "region": "Americas",
-   "department": "Technology",
-   "unit": "GCIO",
-   "posted": "2026-09-29",
-   "matched": [
-    "Securities Services"
-   ],
-   "senior": false,
-   "first_seen": "2026-11-18"
-  },
-  {
    "id": 563774612340019,
    "title": "Supervisor Fund Admin",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612340019",
@@ -2574,23 +2482,6 @@
    ],
    "senior": false,
    "first_seen": "2026-11-04"
-  },
-  {
-   "id": 563774612241411,
-   "title": "Director, Corporate Sales (FX & Rates)",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612241411",
-   "location": "New York, New York, United States",
-   "city": "New York",
-   "country": "United States",
-   "region": "Americas",
-   "department": "Investment Banking, Markets, and Research",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-09-10",
-   "matched": [
-    "capital markets"
-   ],
-   "senior": true,
-   "first_seen": "2026-10-26"
   },
   {
    "id": 563774612203714,
@@ -2862,26 +2753,6 @@
    "first_seen": "2026-11-18"
   },
   {
-   "id": 563774612135550,
-   "title": "Manager Operations",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612135550",
-   "location": "Kolkata, West Bengal, India",
-   "city": "Kolkata",
-   "country": "India",
-   "region": "APAC",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-08-19",
-   "matched": [
-    "custody",
-    "fund accounting",
-    "Securities Services",
-    "capital markets"
-   ],
-   "senior": false,
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": 563774612129345,
    "title": "VP - Head Operations Gift City",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612129345",
@@ -3113,25 +2984,6 @@
    "first_seen": "2026-11-12"
   },
   {
-   "id": 563774611774573,
-   "title": "Fund Administration Team Leader - Trade Lifecycle",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774611774573",
-   "location": "Bangalore, Karnataka, India",
-   "city": "Bangalore",
-   "country": "India",
-   "region": "APAC",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-07-07",
-   "matched": [
-    "custody",
-    "fund administration",
-    "capital markets"
-   ],
-   "senior": false,
-   "first_seen": "2026-11-28"
-  },
-  {
    "id": 563774611751797,
    "title": "Senior Investment Funds Commercialization Manager - Hang Seng Bank (HK)",
    "url": "https://portal.careers.hsbc.com/careers/job/563774611751797",
@@ -3288,24 +3140,6 @@
    ],
    "senior": false,
    "first_seen": "2026-10-16"
-  },
-  {
-   "id": 563774610513561,
-   "title": "Associate, Chief Commercial Office",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774610513561",
-   "location": "New York, New York, United States",
-   "city": "New York",
-   "country": "United States",
-   "region": "Americas",
-   "department": "Investment Banking, Markets, and Research",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-04-03",
-   "matched": [
-    "capital markets",
-    "COO"
-   ],
-   "senior": true,
-   "first_seen": "2026-11-20"
   },
   {
    "id": 563774609532167,
