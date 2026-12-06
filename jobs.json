@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:46:29.893067+00:00",
+ "updated": "2026-12-06T02:03:05.877573+00:00",
  "source": "https://portal.careers.hsbc.com",
  "jobs": [
   {
@@ -195,24 +195,6 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": 563774612733913,
-   "title": "AVP MSS Strategic Business Development",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612733913",
-   "location": "Bangalore, Karnataka, India",
-   "city": "Bangalore",
-   "country": "India",
-   "region": "APAC",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-12-02",
-   "matched": [
-    "MSS",
-    "Securities Services"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-03"
-  },
-  {
    "id": 563774612738349,
    "title": "Associate, Institutional Coverage, ICG",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612738349",
@@ -349,65 +331,6 @@
    ],
    "senior": false,
    "first_seen": "2026-12-01"
-  },
-  {
-   "id": 563774612728586,
-   "title": "Subject Matter Expert - Fund Accounting",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612728586",
-   "location": "Kolkata, West Bengal, India",
-   "city": "Kolkata",
-   "country": "India",
-   "region": "APAC",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-12-01",
-   "matched": [
-    "custody",
-    "fund accounting",
-    "fund administration",
-    "fund services"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": 563774612728013,
-   "title": "Manager Operations - Trade Lifecycle",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612728013",
-   "location": "Bangalore, Karnataka, India",
-   "city": "Bangalore",
-   "country": "India",
-   "region": "APAC",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-12-01",
-   "matched": [
-    "custody",
-    "fund accounting",
-    "Securities Services",
-    "capital markets"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": 563774612729357,
-   "title": "Assistant Vice President - Trade Lifecycle / Multifonds",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612729357",
-   "location": "Bangalore, Karnataka, India",
-   "city": "Bangalore",
-   "country": "India",
-   "region": "APAC",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-12-01",
-   "matched": [
-    "fund administration",
-    "Securities Services",
-    "fund services"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-03"
   },
   {
    "id": 563774612727800,
@@ -617,23 +540,6 @@
    ],
    "senior": false,
    "first_seen": "2026-11-25"
-  },
-  {
-   "id": 563774612690686,
-   "title": "CA Intern",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612690686",
-   "location": "Bangalore, Karnataka, India",
-   "city": "Bangalore",
-   "country": "India",
-   "region": "APAC",
-   "department": "",
-   "unit": "Intl Wealth & Premier Banking",
-   "posted": "2026-11-24",
-   "matched": [
-    "fund services"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-04"
   },
   {
    "id": 563774612687858,
@@ -984,6 +890,23 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": 563774612662858,
+   "title": "Senior Business Analyst - Securities Services",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612662858",
+   "location": "Bangalore, Karnataka, India",
+   "city": "Bangalore",
+   "country": "India",
+   "region": "APAC",
+   "department": "",
+   "unit": "Corp & Inst Banking",
+   "posted": "2026-11-18",
+   "matched": [
+    "Securities Services"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-06"
+  },
+  {
    "id": 563774612682875,
    "title": "GTS Sales Manager",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612682875",
@@ -1070,23 +993,6 @@
    "first_seen": "2026-11-26"
   },
   {
-   "id": 563774612648906,
-   "title": "Senior Business Analyst - Markets and Securities Services",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612648906",
-   "location": "Bangalore, Karnataka, India",
-   "city": "Bangalore",
-   "country": "India",
-   "region": "APAC",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-11-16",
-   "matched": [
-    "Securities Services"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-01"
-  },
-  {
    "id": 563774612649617,
    "title": "Associate, CHINESE CORPORATES, EAST CHINA",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612649617",
@@ -1102,23 +1008,6 @@
    ],
    "senior": false,
    "first_seen": "2026-11-17"
-  },
-  {
-   "id": 563774612638499,
-   "title": "Network Manager (Securities & Cash)",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612638499",
-   "location": "New York, New York, United States",
-   "city": "New York",
-   "country": "United States",
-   "region": "Americas",
-   "department": "Securities and Broking Services",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-11-13",
-   "matched": [
-    "custody"
-   ],
-   "senior": false,
-   "first_seen": "2026-11-19"
   },
   {
    "id": 563774612636032,
@@ -1723,24 +1612,6 @@
    "first_seen": "2026-10-16"
   },
   {
-   "id": 563774612473599,
-   "title": "Assistant Vice President, Valuations Analytics Reporting",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612473599",
-   "location": "Bangalore, Karnataka, India",
-   "city": "Bangalore",
-   "country": "India",
-   "region": "APAC",
-   "department": "",
-   "unit": "Finance",
-   "posted": "2026-10-16",
-   "matched": [
-    "MSS",
-    "Securities Services"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-02"
-  },
-  {
    "id": 563774612472498,
    "title": "Investment Banking Associate",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612472498",
@@ -1756,6 +1627,25 @@
    ],
    "senior": false,
    "first_seen": "2026-12-03"
+  },
+  {
+   "id": 563774612466696,
+   "title": "Senior Fund Administrator - Financial Reporting",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612466696",
+   "location": "Bangalore, Karnataka, India",
+   "city": "Bangalore",
+   "country": "India",
+   "region": "APAC",
+   "department": "",
+   "unit": "Corp & Inst Banking",
+   "posted": "2026-10-15",
+   "matched": [
+    "custody",
+    "fund accounting",
+    "fund services"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-06"
   },
   {
    "id": 563774612466234,
@@ -2129,6 +2019,25 @@
    "first_seen": "2026-10-16"
   },
   {
+   "id": 563774612330360,
+   "title": "Associate Vice President  Operations",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612330360",
+   "location": "Mumbai, Maharashtra, India",
+   "city": "Mumbai",
+   "country": "India",
+   "region": "APAC",
+   "department": "Commercial Banking",
+   "unit": "Corp & Inst Banking",
+   "posted": "2026-09-23",
+   "matched": [
+    "custody",
+    "fund administration",
+    "Securities Services"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-06"
+  },
+  {
    "id": 563774612329737,
    "title": "Senior Analyst, Pricing",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612329737",
@@ -2145,23 +2054,6 @@
    ],
    "senior": false,
    "first_seen": "2026-11-25"
-  },
-  {
-   "id": 563774612324434,
-   "title": "Administration Support (Apprenticeship -12 months)",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612324434",
-   "location": "Mumbai, Maharashtra, India",
-   "city": "Mumbai",
-   "country": "India",
-   "region": "APAC",
-   "department": "Investment Banking, Markets, and Research",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-09-22",
-   "matched": [
-    "capital markets"
-   ],
-   "senior": false,
-   "first_seen": "2026-11-18"
   },
   {
    "id": 563774612319925,
@@ -2623,24 +2515,6 @@
    ],
    "senior": false,
    "first_seen": "2026-11-12"
-  },
-  {
-   "id": 563774611774573,
-   "title": "Manager Operations - Trade Lifecycle",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774611774573",
-   "location": "Bangalore, Karnataka, India",
-   "city": "Bangalore",
-   "country": "India",
-   "region": "APAC",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-07-07",
-   "matched": [
-    "custody",
-    "capital markets"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-02"
   },
   {
    "id": 563774611751797,
