@@ -1,7 +1,114 @@
 {
- "updated": "2026-12-10T09:12:05.677993+00:00",
+ "updated": "2026-12-11T10:47:47.374087+00:00",
  "source": "https://portal.careers.hsbc.com",
  "jobs": [
+  {
+   "id": 563774612808008,
+   "title": "Assistant Vice President - Tax operations",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612808008",
+   "location": "Bangalore, Karnataka, India",
+   "city": "Bangalore",
+   "country": "India",
+   "region": "APAC",
+   "department": "",
+   "unit": "Corp & Inst Banking",
+   "posted": "2026-12-11",
+   "matched": [
+    "fund services"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": 563774612807930,
+   "title": "Officer, Settlement, Direct Custody and Clearing, HSS",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612807930",
+   "location": "Seoul, Seoul, Korea, Republic of",
+   "city": "Seoul",
+   "country": "Republic of",
+   "region": "Other",
+   "department": "",
+   "unit": "Corp & Inst Banking",
+   "posted": "2026-12-10",
+   "matched": [
+    "custody"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": 563774612806245,
+   "title": "Assistant Vice President (AVP) - Client Services, Securities Services (Kuwaiti National)",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612806245",
+   "location": "Kuwait City, Capital Governorate, Kuwait",
+   "city": "Kuwait City",
+   "country": "Kuwait",
+   "region": "MENA",
+   "department": "",
+   "unit": "Corp & Inst Banking",
+   "posted": "2026-12-10",
+   "matched": [
+    "custody",
+    "Securities Services"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": 563774612802774,
+   "title": "Manager - SME",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612802774",
+   "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+   "city": "Kuala Lumpur",
+   "country": "Malaysia",
+   "region": "APAC",
+   "department": "Investment Banking, Markets, and Research",
+   "unit": "Corp & Inst Banking",
+   "posted": "2026-12-10",
+   "matched": [
+    "custody",
+    "fund administration",
+    "Securities Services"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": 563774612806138,
+   "title": "GCIO OPS Manager",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612806138",
+   "location": "Krakow, MA\u0141OPOLSKIE, Poland",
+   "city": "Krakow",
+   "country": "Poland",
+   "region": "Europe",
+   "department": "",
+   "unit": "GCIO",
+   "posted": "2026-12-10",
+   "matched": [
+    "COO"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": 563774612804345,
+   "title": "ETF Operation Supervisor",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612804345",
+   "location": "Dublin, Dublin, Ireland",
+   "city": "Dublin",
+   "country": "Ireland",
+   "region": "Europe",
+   "department": "",
+   "unit": "Corp & Inst Banking",
+   "posted": "2026-12-10",
+   "matched": [
+    "fund administration",
+    "Asset Servicing",
+    "transfer agency"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-11"
+  },
   {
    "id": 563774612802608,
    "title": "Investment Counsellor Analyst, HSBC Qianhai (GCB 6)",
@@ -36,6 +143,42 @@
    ],
    "senior": true,
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": 563774612806133,
+   "title": "Relationship Director",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612806133",
+   "location": "Dublin, Dublin, Ireland",
+   "city": "Dublin",
+   "country": "Ireland",
+   "region": "Europe",
+   "department": "",
+   "unit": "Corp & Inst Banking",
+   "posted": "2026-12-10",
+   "matched": [
+    "capital markets"
+   ],
+   "senior": true,
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": 563774612798525,
+   "title": "Vice President - Non-Financial Risk (NFR) Custody",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612798525",
+   "location": "Quezon, National Capital Region (NCR), Philippines",
+   "city": "Quezon",
+   "country": "Philippines",
+   "region": "APAC",
+   "department": "",
+   "unit": "Corp & Inst Banking",
+   "posted": "2026-12-09",
+   "matched": [
+    "custody",
+    "MSS",
+    "Securities Services"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-11"
   },
   {
    "id": 563774612799802,
@@ -77,6 +220,23 @@
    ],
    "senior": false,
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": 563774612798702,
+   "title": "Senior Programme Manager",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612798702",
+   "location": "Geneva, Geneva, Switzerland",
+   "city": "Geneva",
+   "country": "Switzerland",
+   "region": "Europe",
+   "department": "Private Banking",
+   "unit": "Intl Wealth & Premier Banking",
+   "posted": "2026-12-09",
+   "matched": [
+    "COO"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-11"
   },
   {
    "id": 563774612792839,
@@ -150,6 +310,23 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": 563774612802490,
+   "title": "Associate, Telecoms, Media and Technology",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612802490",
+   "location": "San Francisco, California, United States",
+   "city": "San Francisco",
+   "country": "United States",
+   "region": "Americas",
+   "department": "Commercial Banking",
+   "unit": "Corp & Inst Banking",
+   "posted": "2026-12-08",
+   "matched": [
+    "capital markets"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": 563774612795063,
    "title": "Director, Head of Mid-Market Investment Banking",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612795063",
@@ -165,6 +342,23 @@
    ],
    "senior": true,
    "first_seen": "2026-12-09"
+  },
+  {
+   "id": 563774612796109,
+   "title": "Regional Transformation  Project Manager - Global Capability Network",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612796109",
+   "location": "Cairo, Cairo, Egypt",
+   "city": "Cairo",
+   "country": "Egypt",
+   "region": "MENA",
+   "department": "",
+   "unit": "GCOO",
+   "posted": "2026-12-08",
+   "matched": [
+    "COO"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-11"
   },
   {
    "id": 563774612763062,
@@ -417,24 +611,6 @@
    "first_seen": "2026-12-08"
   },
   {
-   "id": 563774612734095,
-   "title": "ASSISTANT MANAGER OPERATIONS - Asset Servicing",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612734095",
-   "location": "Bangalore, Karnataka, India",
-   "city": "Bangalore",
-   "country": "India",
-   "region": "APAC",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-12-02",
-   "matched": [
-    "Asset Servicing",
-    "Securities Services"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-10"
-  },
-  {
    "id": 563774612732986,
    "title": "Fund Accountant",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612732986",
@@ -520,23 +696,6 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": 563774612735022,
-   "title": "Regional Support and Ops Member(Apprentice-12 Months)",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612735022",
-   "location": "Mumbai, Maharashtra, India",
-   "city": "Mumbai",
-   "country": "India",
-   "region": "APAC",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-12-02",
-   "matched": [
-    "Securities Services"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-02"
-  },
-  {
    "id": 563774612737201,
    "title": "Client Relationship Management Apprentice (12 Months)",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612737201",
@@ -552,57 +711,6 @@
    ],
    "senior": false,
    "first_seen": "2026-12-07"
-  },
-  {
-   "id": 563774612737123,
-   "title": "Client Relationship Management Apprentice (12 Months)",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612737123",
-   "location": "Bangalore, Karnataka, India",
-   "city": "Bangalore",
-   "country": "India",
-   "region": "APAC",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-12-02",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": 563774612737121,
-   "title": "Client Relationship Management Apprentice (12 Months)",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612737121",
-   "location": "Gurugram, Haryana, India",
-   "city": "Gurugram",
-   "country": "India",
-   "region": "APAC",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-12-02",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": 563774612737011,
-   "title": "Client Relationship Management Apprentice (12 Months)",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612737011",
-   "location": "Gurugram, Haryana, India",
-   "city": "Gurugram",
-   "country": "India",
-   "region": "APAC",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-12-02",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-02"
   },
   {
    "id": 563774612727589,
@@ -646,25 +754,6 @@
    "first_seen": "2026-12-08"
   },
   {
-   "id": 563774612729357,
-   "title": "Assistant Vice President - Trade Lifecycle / Multifonds",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612729357",
-   "location": "Bangalore, Karnataka, India",
-   "city": "Bangalore",
-   "country": "India",
-   "region": "APAC",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-12-01",
-   "matched": [
-    "fund administration",
-    "Securities Services",
-    "fund services"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-08"
-  },
-  {
    "id": 563774612727800,
    "title": "Associate, Corporate Sales",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612727800",
@@ -697,6 +786,23 @@
    ],
    "senior": false,
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": 563774612729498,
+   "title": "Sr. Associate Director, Delivery Management",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612729498",
+   "location": "Pune, Maharashtra, India",
+   "city": "Pune",
+   "country": "India",
+   "region": "APAC",
+   "department": "Technology",
+   "unit": "GCIO",
+   "posted": "2026-12-01",
+   "matched": [
+    "COO"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-11"
   },
   {
    "id": 563774612718213,
@@ -785,26 +891,6 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": 563774612710989,
-   "title": "AVP - Custody Operations, Securities Services",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612710989",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "city": "Dubai",
-   "country": "United Arab Emirates",
-   "region": "MENA",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-11-27",
-   "matched": [
-    "custody",
-    "MSS",
-    "Securities Services",
-    "capital markets"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-05"
-  },
-  {
    "id": 563774612709259,
    "title": "Director, CIB Business Risk - Banking, Capital Markets & Advisory - US",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612709259",
@@ -889,23 +975,6 @@
    ],
    "senior": false,
    "first_seen": "2026-12-01"
-  },
-  {
-   "id": 563774612693516,
-   "title": "Performance and Engagement Manager",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612693516",
-   "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
-   "city": "Kuala Lumpur",
-   "country": "Malaysia",
-   "region": "APAC",
-   "department": "Operations",
-   "unit": "GCOO",
-   "posted": "2026-11-25",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-11-27"
   },
   {
    "id": 563774612692023,
@@ -1029,6 +1098,23 @@
    "first_seen": "2026-11-26"
   },
   {
+   "id": 563774612670330,
+   "title": "Relationship Manager",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612670330",
+   "location": "Guernsey",
+   "city": "Guernsey",
+   "country": "Guernsey",
+   "region": "Europe",
+   "department": "Private Banking",
+   "unit": "Intl Wealth & Premier Banking",
+   "posted": "2026-11-19",
+   "matched": [
+    "custody"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": 563774612666450,
    "title": "Funds Oversight Lead, Associate Director, HK, GTFS",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612666450",
@@ -1047,24 +1133,21 @@
    "first_seen": "2026-11-20"
   },
   {
-   "id": 563774612666706,
-   "title": "Manager Operations - Exchange Traded Funds",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612666706",
-   "location": "Bangalore, Karnataka, India",
-   "city": "Bangalore",
-   "country": "India",
+   "id": 563774612666405,
+   "title": "Operations Manager, Client Settlement, HSBC Qianhai (GCB 5)",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612666405",
+   "location": "Shenzhen, Guangdong, China",
+   "city": "Shenzhen",
+   "country": "China",
    "region": "APAC",
-   "department": "",
+   "department": "Operations",
    "unit": "Corp & Inst Banking",
    "posted": "2026-11-19",
    "matched": [
-    "fund accounting",
-    "Securities Services",
-    "fund services",
     "capital markets"
    ],
    "senior": false,
-   "first_seen": "2026-12-10"
+   "first_seen": "2026-12-11"
   },
   {
    "id": 563774612666676,
@@ -1118,22 +1201,21 @@
    "first_seen": "2026-11-20"
   },
   {
-   "id": 563774612664657,
-   "title": "Settlements Clerk",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612664657",
-   "location": "London, United Kingdom",
-   "city": "London",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "department": "Commercial Banking",
+   "id": 563774612682875,
+   "title": "GTS Sales Manager",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612682875",
+   "location": "Bangkok, Bangkok, Thailand",
+   "city": "Bangkok",
+   "country": "Thailand",
+   "region": "APAC",
+   "department": "",
    "unit": "Corp & Inst Banking",
    "posted": "2026-11-18",
    "matched": [
-    "custody",
-    "MSS"
+    "Securities Services"
    ],
    "senior": false,
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-11"
   },
   {
    "id": 563774612661673,
@@ -1151,6 +1233,23 @@
    ],
    "senior": false,
    "first_seen": "2026-11-18"
+  },
+  {
+   "id": 563774612659801,
+   "title": "Analyst - Global Banking",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612659801",
+   "location": "Bangalore, Karnataka, India",
+   "city": "Bangalore",
+   "country": "India",
+   "region": "APAC",
+   "department": "",
+   "unit": "Corp & Inst Banking",
+   "posted": "2026-11-17",
+   "matched": [
+    "capital markets"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-11"
   },
   {
    "id": 563774612648906,
@@ -1202,6 +1301,24 @@
    ],
    "senior": false,
    "first_seen": "2026-12-08"
+  },
+  {
+   "id": 563774612637865,
+   "title": "ETF Operations Manager",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612637865",
+   "location": "Dublin, Dublin, Ireland",
+   "city": "Dublin",
+   "country": "Ireland",
+   "region": "Europe",
+   "department": "",
+   "unit": "Corp & Inst Banking",
+   "posted": "2026-11-13",
+   "matched": [
+    "Asset Servicing",
+    "transfer agency"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-11"
   },
   {
    "id": 563774612636032,
@@ -1298,23 +1415,6 @@
    "id": 563774612628755,
    "title": "Regional Support and Operations Member(Apprenticeship 12 Months)",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612628755",
-   "location": "Mumbai, Maharashtra, India",
-   "city": "Mumbai",
-   "country": "India",
-   "region": "APAC",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-11-11",
-   "matched": [
-    "Securities Services"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-08"
-  },
-  {
-   "id": 563774612628708,
-   "title": "Regional Support and Operations Member(Apprenticeship 12 Months)",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612628708",
    "location": "Mumbai, Maharashtra, India",
    "city": "Mumbai",
    "country": "India",
@@ -1434,23 +1534,6 @@
    ],
    "senior": false,
    "first_seen": "2026-11-11"
-  },
-  {
-   "id": 563774612613594,
-   "title": "Fund Accountant - DCC",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612613594",
-   "location": "Guangzhou, Guangdong, China",
-   "city": "Guangzhou",
-   "country": "China",
-   "region": "APAC",
-   "department": "Securities and Broking Services",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-11-09",
-   "matched": [
-    "custody"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-10"
   },
   {
    "id": 563774612613461,
@@ -1683,6 +1766,24 @@
    "first_seen": "2026-11-05"
   },
   {
+   "id": 563774612583957,
+   "title": "SVP Product Control",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612583957",
+   "location": "Mumbai, Maharashtra, India",
+   "city": "Mumbai",
+   "country": "India",
+   "region": "APAC",
+   "department": "Finance & Controlling",
+   "unit": "Finance",
+   "posted": "2026-11-03",
+   "matched": [
+    "MSS",
+    "Securities Services"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": 563774612583951,
    "title": "Associate Director - Account Management, Securities Services",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612583951",
@@ -1750,24 +1851,6 @@
    ],
    "senior": false,
    "first_seen": "2026-11-30"
-  },
-  {
-   "id": 563774612562738,
-   "title": "Product Specialist, HSBC Qianhai (GCB 5)",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612562738",
-   "location": "Shanghai, Shanghai, China",
-   "city": "Shanghai",
-   "country": "China",
-   "region": "APAC",
-   "department": "Private Banking",
-   "unit": "Intl Wealth & Premier Banking",
-   "posted": "2026-10-30",
-   "matched": [
-    "Securities Services",
-    "capital markets"
-   ],
-   "senior": false,
-   "first_seen": "2026-10-30"
   },
   {
    "id": 563774612558631,
@@ -1912,6 +1995,26 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": 563774612506221,
+   "title": "Senior Fund Administrator - Traditional Fund Accounting",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612506221",
+   "location": "Bangalore, Karnataka, India",
+   "city": "Bangalore",
+   "country": "India",
+   "region": "APAC",
+   "department": "",
+   "unit": "Corp & Inst Banking",
+   "posted": "2026-10-19",
+   "matched": [
+    "custody",
+    "fund accounting",
+    "Securities Services",
+    "fund services"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": 563774612470620,
    "title": "Derivative Operations Officer",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612470620",
@@ -1930,24 +2033,6 @@
    ],
    "senior": false,
    "first_seen": "2026-10-16"
-  },
-  {
-   "id": 563774612473599,
-   "title": "Assistant Vice President, Valuations Analytics Reporting",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612473599",
-   "location": "Bangalore, Karnataka, India",
-   "city": "Bangalore",
-   "country": "India",
-   "region": "APAC",
-   "department": "",
-   "unit": "Finance",
-   "posted": "2026-10-16",
-   "matched": [
-    "MSS",
-    "Securities Services"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-08"
   },
   {
    "id": 563774612473673,
@@ -2000,23 +2085,6 @@
    ],
    "senior": false,
    "first_seen": "2026-11-28"
-  },
-  {
-   "id": 563774612461698,
-   "title": "Associate, Public Sector",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612461698",
-   "location": "Beijing, Beijing, China",
-   "city": "Beijing",
-   "country": "China",
-   "region": "APAC",
-   "department": "Commercial Banking",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-10-14",
-   "matched": [
-    "Securities Services"
-   ],
-   "senior": false,
-   "first_seen": "2026-10-16"
   },
   {
    "id": 563774612461690,
@@ -2850,24 +2918,6 @@
    ],
    "senior": false,
    "first_seen": "2026-10-16"
-  },
-  {
-   "id": 563774611773577,
-   "title": "Senior Product Manager, Global Custody",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774611773577",
-   "location": "Central, Hong Kong Island, Hong Kong",
-   "city": "Central",
-   "country": "Hong Kong",
-   "region": "APAC",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-07-07",
-   "matched": [
-    "custody",
-    "Securities Services"
-   ],
-   "senior": false,
-   "first_seen": "2026-11-12"
   },
   {
    "id": 563774611751791,
