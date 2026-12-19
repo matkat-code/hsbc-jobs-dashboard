@@ -1,7 +1,24 @@
 {
- "updated": "2026-12-19T00:04:42.772006+00:00",
+ "updated": "2026-12-19T23:44:12.219007+00:00",
  "source": "https://portal.careers.hsbc.com",
  "jobs": [
+  {
+   "id": 563774612867207,
+   "title": "Client Relationship Support (Apprentice - 12 Months)",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612867207",
+   "location": "Mumbai, Maharashtra, India",
+   "city": "Mumbai",
+   "country": "India",
+   "region": "APAC",
+   "department": "",
+   "unit": "Corp & Inst Banking",
+   "posted": "2026-12-19",
+   "matched": [
+    "Securities Services"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-19"
+  },
   {
    "id": 563774612861153,
    "title": "Associate, Futures Execution",
@@ -377,6 +394,23 @@
    ],
    "senior": false,
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": 563774612811907,
+   "title": "HR Operations - Retirement Benefits (Apprentice - 12 Months)",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612811907",
+   "location": "Mumbai, Maharashtra, India",
+   "city": "Mumbai",
+   "country": "India",
+   "region": "APAC",
+   "department": "",
+   "unit": "People, Governance and Communi",
+   "posted": "2026-12-13",
+   "matched": [
+    "custody"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-19"
   },
   {
    "id": 563774612807619,
@@ -1233,6 +1267,74 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": 563774612737201,
+   "title": "Client Relationship Management Apprentice (12 Months)",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612737201",
+   "location": "Mumbai, Maharashtra, India",
+   "city": "Mumbai",
+   "country": "India",
+   "region": "APAC",
+   "department": "",
+   "unit": "Corp & Inst Banking",
+   "posted": "2026-12-02",
+   "matched": [
+    "COO"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": 563774612737123,
+   "title": "Client Relationship Management Apprentice (12 Months)",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612737123",
+   "location": "Bangalore, Karnataka, India",
+   "city": "Bangalore",
+   "country": "India",
+   "region": "APAC",
+   "department": "",
+   "unit": "Corp & Inst Banking",
+   "posted": "2026-12-02",
+   "matched": [
+    "COO"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": 563774612737121,
+   "title": "Client Relationship Management Apprentice (12 Months)",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612737121",
+   "location": "Gurugram, Haryana, India",
+   "city": "Gurugram",
+   "country": "India",
+   "region": "APAC",
+   "department": "",
+   "unit": "Corp & Inst Banking",
+   "posted": "2026-12-02",
+   "matched": [
+    "COO"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": 563774612737011,
+   "title": "Client Relationship Management Apprentice (12 Months)",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612737011",
+   "location": "Gurugram, Haryana, India",
+   "city": "Gurugram",
+   "country": "India",
+   "region": "APAC",
+   "department": "",
+   "unit": "Corp & Inst Banking",
+   "posted": "2026-12-02",
+   "matched": [
+    "COO"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-19"
+  },
+  {
    "id": 563774612727589,
    "title": "Settlement Manager",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612727589",
@@ -1679,23 +1781,6 @@
    ],
    "senior": false,
    "first_seen": "2026-12-19"
-  },
-  {
-   "id": 563774612638499,
-   "title": "AVP, Network Manager (Securities & Cash)",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612638499",
-   "location": "New York, New York, United States",
-   "city": "New York",
-   "country": "United States",
-   "region": "Americas",
-   "department": "Securities and Broking Services",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-11-13",
-   "matched": [
-    "custody"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-08"
   },
   {
    "id": 563774612637865,
@@ -2341,23 +2426,6 @@
    "first_seen": "2026-10-16"
   },
   {
-   "id": 563774612379616,
-   "title": "Associate",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612379616",
-   "location": "Beijing, Beijing, China",
-   "city": "Beijing",
-   "country": "China",
-   "region": "APAC",
-   "department": "Commercial Banking",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-09-30",
-   "matched": [
-    "Securities Services"
-   ],
-   "senior": false,
-   "first_seen": "2026-11-19"
-  },
-  {
    "id": 563774612378322,
    "title": "US CIB COO Business Manager",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612378322",
@@ -2410,40 +2478,6 @@
    ],
    "senior": false,
    "first_seen": "2026-10-16"
-  },
-  {
-   "id": 563774612377287,
-   "title": "eTrading Engineering Lead",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612377287",
-   "location": "Toronto, Ontario, Canada",
-   "city": "Toronto",
-   "country": "Canada",
-   "region": "Americas",
-   "department": "Technology",
-   "unit": "GCIO",
-   "posted": "2026-09-29",
-   "matched": [
-    "Securities Services"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": 563774612377289,
-   "title": "eTrading Full Stack Engineering - Compute",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612377289",
-   "location": "Toronto, Ontario, Canada",
-   "city": "Toronto",
-   "country": "Canada",
-   "region": "Americas",
-   "department": "Technology",
-   "unit": "GCIO",
-   "posted": "2026-09-29",
-   "matched": [
-    "Securities Services"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-05"
   },
   {
    "id": 563774612339893,
@@ -2901,28 +2935,6 @@
    ],
    "senior": true,
    "first_seen": "2026-11-20"
-  },
-  {
-   "id": 563774611825988,
-   "title": "Associate Director, Securities Services Sales",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774611825988",
-   "location": "New York, New York, United States",
-   "city": "New York",
-   "country": "United States",
-   "region": "Americas",
-   "department": "Securities and Broking Services",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-07-10",
-   "matched": [
-    "custody",
-    "fund administration",
-    "MSS",
-    "Asset Servicing",
-    "transfer agency",
-    "Securities Services"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-02"
   },
   {
    "id": 563774611804424,
