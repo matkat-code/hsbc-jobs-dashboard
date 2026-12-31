@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:49:55.988086+00:00",
+ "updated": "2026-12-31T01:31:35.201204+00:00",
  "source": "https://portal.careers.hsbc.com",
  "jobs": [
   {
@@ -73,6 +73,24 @@
    ],
    "senior": true,
    "first_seen": "2026-12-29"
+  },
+  {
+   "id": 563774612939893,
+   "title": "Product Delivery Manager - Custody / Asset Servicing",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612939893",
+   "location": "Bangalore, Karnataka, India",
+   "city": "Bangalore",
+   "country": "India",
+   "region": "APAC",
+   "department": "",
+   "unit": "Corp & Inst Banking",
+   "posted": "2026-12-24",
+   "matched": [
+    "custody",
+    "Asset Servicing"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-31"
   },
   {
    "id": 563774612939643,
@@ -195,6 +213,26 @@
    ],
    "senior": false,
    "first_seen": "2026-12-29"
+  },
+  {
+   "id": 563774612933052,
+   "title": "O'fuq Programme - Markets and Securities Services (MSS) - (Qatari Nationals Only)",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612933052",
+   "location": "Doha, Ad Dawhah, Qatar",
+   "city": "Doha",
+   "country": "Qatar",
+   "region": "MENA",
+   "department": "",
+   "unit": "Corp & Inst Banking",
+   "posted": "2026-12-22",
+   "matched": [
+    "custody",
+    "fund administration",
+    "MSS",
+    "Securities Services"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-31"
   },
   {
    "id": 563774612923735,
@@ -403,6 +441,24 @@
    "first_seen": "2026-12-22"
   },
   {
+   "id": 563774612862337,
+   "title": "Associate, Institutional Portfolio Group (IPG)",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612862337",
+   "location": "New York, New York, United States",
+   "city": "New York",
+   "country": "United States",
+   "region": "Americas",
+   "department": "Commercial Banking",
+   "unit": "Corp & Inst Banking",
+   "posted": "2026-12-18",
+   "matched": [
+    "custody",
+    "capital markets"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": 563774612861153,
    "title": "Associate, Futures Execution",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612861153",
@@ -418,6 +474,23 @@
    ],
    "senior": false,
    "first_seen": "2026-12-24"
+  },
+  {
+   "id": 563774612857501,
+   "title": "Analyst - Client Management, HSBC Qianhai (GCB 6)",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612857501",
+   "location": "Shenzhen, Guangdong, China",
+   "city": "Shenzhen",
+   "country": "China",
+   "region": "APAC",
+   "department": "Operations",
+   "unit": "Corp & Inst Banking",
+   "posted": "2026-12-18",
+   "matched": [
+    "capital markets"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-31"
   },
   {
    "id": 563774612856587,
@@ -677,24 +750,6 @@
    ],
    "senior": false,
    "first_seen": "2026-12-16"
-  },
-  {
-   "id": 563774612830176,
-   "title": "Assistant Manager",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612830176",
-   "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
-   "city": "Kuala Lumpur",
-   "country": "Malaysia",
-   "region": "APAC",
-   "department": "Investment Banking, Markets, and Research",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-12-16",
-   "matched": [
-    "Asset Servicing",
-    "capital markets"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-17"
   },
   {
    "id": 563774612828664,
@@ -1183,40 +1238,6 @@
    "first_seen": "2026-12-14"
   },
   {
-   "id": 563774612754605,
-   "title": "IWPB Technology Service Line Management",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612754605",
-   "location": "Toluca, Mexico State, Mexico",
-   "city": "Toluca",
-   "country": "Mexico",
-   "region": "Americas",
-   "department": "Technology",
-   "unit": "GCIO",
-   "posted": "2026-12-04",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": 563774612739747,
-   "title": "Associate Vice President- Credit Operations",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612739747",
-   "location": "Mumbai, Maharashtra, India",
-   "city": "Mumbai",
-   "country": "India",
-   "region": "APAC",
-   "department": "Commercial Banking",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-12-03",
-   "matched": [
-    "Securities Services"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-15"
-  },
-  {
    "id": 563774612738891,
    "title": "Sr. Associate Director, GCIO Ops Manager",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612738891",
@@ -1543,23 +1564,6 @@
    "first_seen": "2026-12-19"
   },
   {
-   "id": 563774612633284,
-   "title": "Assistant Vice President, Management Reporting, Cost",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612633284",
-   "location": "Chennai, Tamil Nadu, India",
-   "city": "Chennai",
-   "country": "India",
-   "region": "APAC",
-   "department": "",
-   "unit": "Finance",
-   "posted": "2026-11-12",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-24"
-  },
-  {
    "id": 563774612616262,
    "title": "Associate, Performance & Business Management",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612616262",
@@ -1869,23 +1873,6 @@
    ],
    "senior": false,
    "first_seen": "2026-12-22"
-  },
-  {
-   "id": 563774612380647,
-   "title": "Senior Manager, Third Party Risk Management",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612380647",
-   "location": "Singapore, Central Singapore, Singapore",
-   "city": "Singapore",
-   "country": "Singapore",
-   "region": "APAC",
-   "department": "",
-   "unit": "GCOO",
-   "posted": "2026-09-30",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-16"
   },
   {
    "id": 563774612339893,
@@ -2272,23 +2259,6 @@
    ],
    "senior": false,
    "first_seen": "2026-12-22"
-  },
-  {
-   "id": 563774611553616,
-   "title": "People Enablement and Lead Learning Practitioner",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774611553616",
-   "location": "Azcapotzalco, Ciudad de M\u00e9xico, Mexico",
-   "city": "Azcapotzalco",
-   "country": "Mexico",
-   "region": "Americas",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-06-18",
-   "matched": [
-    "MSS"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-16"
   },
   {
    "id": 563774611503171,
