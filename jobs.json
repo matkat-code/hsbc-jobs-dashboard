@@ -1,7 +1,24 @@
 {
- "updated": "2026-12-31T01:31:35.201204+00:00",
+ "updated": "2027-01-01T01:49:55.744377+00:00",
  "source": "https://portal.careers.hsbc.com",
  "jobs": [
+  {
+   "id": 563774612959173,
+   "title": "Administration and Business Supt",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612959173",
+   "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+   "city": "Kuala Lumpur",
+   "country": "Malaysia",
+   "region": "APAC",
+   "department": "",
+   "unit": "Corp & Inst Banking",
+   "posted": "2026-12-31",
+   "matched": [
+    "Securities Services"
+   ],
+   "senior": false,
+   "first_seen": "2027-01-01"
+  },
   {
    "id": 563774612945125,
    "title": "Director, Private Assets, Securities Services",
@@ -75,24 +92,6 @@
    "first_seen": "2026-12-29"
   },
   {
-   "id": 563774612939893,
-   "title": "Product Delivery Manager - Custody / Asset Servicing",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612939893",
-   "location": "Bangalore, Karnataka, India",
-   "city": "Bangalore",
-   "country": "India",
-   "region": "APAC",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-12-24",
-   "matched": [
-    "custody",
-    "Asset Servicing"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-31"
-  },
-  {
    "id": 563774612939643,
    "title": "Manager Operations",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612939643",
@@ -107,23 +106,6 @@
     "custody",
     "Securities Services",
     "fund services"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-25"
-  },
-  {
-   "id": 563774612939467,
-   "title": "Senior Specialist,Payment Services",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612939467",
-   "location": "Tokyo, Tokyo, Japan",
-   "city": "Tokyo",
-   "country": "Japan",
-   "region": "APAC",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-12-24",
-   "matched": [
-    "MSS"
    ],
    "senior": false,
    "first_seen": "2026-12-25"
@@ -353,24 +335,6 @@
    ],
    "senior": false,
    "first_seen": "2026-12-22"
-  },
-  {
-   "id": 563774612902158,
-   "title": "Senior Relationship Manager - Corporate Banking",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612902158",
-   "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates",
-   "city": "Abu Dhabi",
-   "country": "United Arab Emirates",
-   "region": "MENA",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-12-21",
-   "matched": [
-    "Securities Services",
-    "capital markets"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-25"
   },
   {
    "id": 563774612933677,
@@ -648,24 +612,6 @@
    "first_seen": "2026-12-25"
   },
   {
-   "id": 563774612828974,
-   "title": "Client Service Manager (6M)",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612828974",
-   "location": "Seoul, Seoul, Korea, Republic of",
-   "city": "Seoul",
-   "country": "Republic of",
-   "region": "Other",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-12-16",
-   "matched": [
-    "custody",
-    "Asset Servicing"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-16"
-  },
-  {
    "id": 563774612829650,
    "title": "Credit Advisory Platform Specialist",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612829650",
@@ -820,6 +766,23 @@
    "first_seen": "2026-12-16"
   },
   {
+   "id": 563774612823514,
+   "title": "Senior Associate, Global Corporates - Commercial Real Estate (Corporate & Institutional Banking)",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612823514",
+   "location": "Melbourne, Victoria, Australia",
+   "city": "Melbourne",
+   "country": "Australia",
+   "region": "APAC",
+   "department": "Commercial Banking",
+   "unit": "Corp & Inst Banking",
+   "posted": "2026-12-15",
+   "matched": [
+    "capital markets"
+   ],
+   "senior": false,
+   "first_seen": "2026-12-15"
+  },
+  {
    "id": 563774612825746,
    "title": "Relationship Manager - Portfolio Coverage - Corporate Banking ( UAE National Role )",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612825746",
@@ -871,40 +834,6 @@
    "first_seen": "2026-12-18"
   },
   {
-   "id": 563774612823531,
-   "title": "AI Senior Product Proposition and Commercialization Manager- Global Payments Solutions",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612823531",
-   "location": "Singapore, Singapore",
-   "city": "Singapore",
-   "country": "Singapore",
-   "region": "APAC",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-12-15",
-   "matched": [
-    "Securities Services"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-17"
-  },
-  {
-   "id": 563774612823514,
-   "title": "Senior Associate, Global Corporates - Commercial Real Estate (Corporate & Institutional Banking)",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612823514",
-   "location": "Melbourne, Victoria, Australia",
-   "city": "Melbourne",
-   "country": "Australia",
-   "region": "APAC",
-   "department": "Commercial Banking",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-12-15",
-   "matched": [
-    "capital markets"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-15"
-  },
-  {
    "id": 563774612824946,
    "title": "Senior Wealth and Personal Banking Executive - Contact Centre and Remote Channel",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612824946",
@@ -954,26 +883,6 @@
    ],
    "senior": false,
    "first_seen": "2026-12-22"
-  },
-  {
-   "id": 563774612807619,
-   "title": "Supervisor Fund Admin Services Support",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612807619",
-   "location": "Jakarta, West Java, Indonesia",
-   "city": "Jakarta",
-   "country": "Indonesia",
-   "region": "APAC",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-12-11",
-   "matched": [
-    "custody",
-    "fund administration",
-    "Securities Services",
-    "fund services"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-14"
   },
   {
    "id": 563774612810494,
@@ -1289,40 +1198,6 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": 563774612732962,
-   "title": "Associate, Chinese Corporates, South China",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612732962",
-   "location": "Shenzhen, Guangdong, China",
-   "city": "Shenzhen",
-   "country": "China",
-   "region": "APAC",
-   "department": "Commercial Banking",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-12-02",
-   "matched": [
-    "Securities Services"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": 563774612727800,
-   "title": "Associate, Corporate Sales",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612727800",
-   "location": "Bangkok, Bangkok, Thailand",
-   "city": "Bangkok",
-   "country": "Thailand",
-   "region": "APAC",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-12-01",
-   "matched": [
-    "MSS"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-14"
-  },
-  {
    "id": 563774612718213,
    "title": "Engineering Lead - Digital Assets Technology",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612718213",
@@ -1358,23 +1233,6 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": 563774612718278,
-   "title": "Senior Data and Analytics Manager",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612718278",
-   "location": "Shanghai, Shanghai, China",
-   "city": "Shanghai",
-   "country": "China",
-   "region": "APAC",
-   "department": "Reporting and Analytics",
-   "unit": "GCOO",
-   "posted": "2026-11-30",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-01"
-  },
-  {
    "id": 563774612698347,
    "title": "Analyst, Structured Equity Financing - Capital Markets and Advisory",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612698347",
@@ -1404,24 +1262,6 @@
    "posted": "2026-11-26",
    "matched": [
     "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": 563774612692023,
-   "title": "Associate - Liquidity Sales LatAm",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612692023",
-   "location": "Miami, Florida, United States",
-   "city": "Miami",
-   "country": "United States",
-   "region": "Americas",
-   "department": "Asset and Wealth Management",
-   "unit": "Intl Wealth & Premier Banking",
-   "posted": "2026-11-24",
-   "matched": [
-    "fund administration",
-    "capital markets"
    ],
    "senior": false,
    "first_seen": "2026-12-10"
@@ -1459,6 +1299,24 @@
    ],
    "senior": false,
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": 563774612676395,
+   "title": "Marketing Manager - Content & Digital - Marketing (f/m/d)",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612676395",
+   "location": "PARIS, Paris, France",
+   "city": "PARIS",
+   "country": "France",
+   "region": "Europe",
+   "department": "",
+   "unit": "Brand and Marketing",
+   "posted": "2026-11-20",
+   "matched": [
+    "MSS",
+    "Securities Services"
+   ],
+   "senior": false,
+   "first_seen": "2027-01-01"
   },
   {
    "id": 563774612673253,
@@ -1528,23 +1386,6 @@
    ],
    "senior": false,
    "first_seen": "2026-11-20"
-  },
-  {
-   "id": 563774612661673,
-   "title": "Syndicated Finance and Corporate Advisory Manager - Hang Seng Bank (HK)",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612661673",
-   "location": "Central, Hong Kong Island, Hong Kong",
-   "city": "Central",
-   "country": "Hong Kong",
-   "region": "APAC",
-   "department": "Commercial Banking",
-   "unit": "HK Business",
-   "posted": "2026-11-18",
-   "matched": [
-    "capital markets"
-   ],
-   "senior": false,
-   "first_seen": "2026-11-18"
   },
   {
    "id": 563774612649617,
@@ -1631,23 +1472,6 @@
    ],
    "senior": false,
    "first_seen": "2026-11-11"
-  },
-  {
-   "id": 563774612599270,
-   "title": "Senior Legal Counsel",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612599270",
-   "location": "Singapore, Singapore",
-   "city": "Singapore",
-   "country": "Singapore",
-   "region": "APAC",
-   "department": "",
-   "unit": "Legal",
-   "posted": "2026-11-06",
-   "matched": [
-    "capital markets"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-10"
   },
   {
    "id": 563774612589200,
@@ -1789,58 +1613,6 @@
    "first_seen": "2026-12-15"
   },
   {
-   "id": 563774612461891,
-   "title": "Officer, Accounting, Trustee and Custodian Services, MSS (Maternity BU)",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612461891",
-   "location": "Seoul, Seoul, Korea, Republic of",
-   "city": "Seoul",
-   "country": "Republic of",
-   "region": "Other",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-10-14",
-   "matched": [
-    "fund accounting",
-    "MSS"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-16"
-  },
-  {
-   "id": 563774612461690,
-   "title": "BCO Servicing Analyst",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612461690",
-   "location": "Beijing, Beijing, China",
-   "city": "Beijing",
-   "country": "China",
-   "region": "APAC",
-   "department": "Commercial Banking",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-10-14",
-   "matched": [
-    "Securities Services"
-   ],
-   "senior": false,
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": 563774612457658,
-   "title": "Associate Vice President - Data Analytics and Transformation",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612457658",
-   "location": "Mumbai, Maharashtra, India",
-   "city": "Mumbai",
-   "country": "India",
-   "region": "APAC",
-   "department": "Asset and Wealth Management",
-   "unit": "Intl Wealth & Premier Banking",
-   "posted": "2026-10-13",
-   "matched": [
-    "capital markets"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-09"
-  },
-  {
    "id": 563774612391613,
    "title": "Manager, Global Custody Tax Services - Tax Operations",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612391613",
@@ -1856,42 +1628,6 @@
    ],
    "senior": false,
    "first_seen": "2026-11-17"
-  },
-  {
-   "id": 563774612379616,
-   "title": "Associate",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612379616",
-   "location": "Beijing, Beijing, China",
-   "city": "Beijing",
-   "country": "China",
-   "region": "APAC",
-   "department": "Commercial Banking",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-09-30",
-   "matched": [
-    "Securities Services"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-22"
-  },
-  {
-   "id": 563774612339893,
-   "title": "Officer Fund Admin",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612339893",
-   "location": "Jakarta, West Java, Indonesia",
-   "city": "Jakarta",
-   "country": "Indonesia",
-   "region": "APAC",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-09-25",
-   "matched": [
-    "custody",
-    "fund administration",
-    "Securities Services"
-   ],
-   "senior": false,
-   "first_seen": "2026-10-16"
   },
   {
    "id": 563774612333472,
@@ -1928,23 +1664,6 @@
    ],
    "senior": false,
    "first_seen": "2026-12-24"
-  },
-  {
-   "id": 563774612319925,
-   "title": "\u3010\u898b\u773c\u754c\u3001\u898b\u5be6\u529b\u3001\u898b\u6ed9\u8c50\u3011\u5353\u8d8a\u7406\u8ca1\u5ba2\u6236\u7d93\u7406\u62db\u8058 - Premier Relationship Manager Recruitment",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612319925",
-   "location": "Central, Hong Kong Island, Hong Kong",
-   "city": "Central",
-   "country": "Hong Kong",
-   "region": "APAC",
-   "department": "",
-   "unit": "HK Business",
-   "posted": "2026-09-22",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-10-16"
   },
   {
    "id": 563774612312822,
@@ -2107,24 +1826,6 @@
    "first_seen": "2026-10-16"
   },
   {
-   "id": 563774612110885,
-   "title": "Head of Product Solutions Technology",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612110885",
-   "location": "Guangzhou, Guangdong, China",
-   "city": "Guangzhou",
-   "country": "China",
-   "region": "APAC",
-   "department": "",
-   "unit": "GCIO",
-   "posted": "2026-08-13",
-   "matched": [
-    "Securities Services",
-    "digital assets"
-   ],
-   "senior": true,
-   "first_seen": "2026-10-16"
-  },
-  {
    "id": 563774612025539,
    "title": "Corporate Banking Manager",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612025539",
@@ -2159,23 +1860,6 @@
    "first_seen": "2026-12-15"
   },
   {
-   "id": 563774611984676,
-   "title": "Associate Relationship Manager",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774611984676",
-   "location": "Mongkok, Kowloon, Hong Kong",
-   "city": "Mongkok",
-   "country": "Hong Kong",
-   "region": "APAC",
-   "department": "",
-   "unit": "HK Business",
-   "posted": "2026-07-21",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-10-16"
-  },
-  {
    "id": 563774612045476,
    "title": "Head of Business Credit Office (BCO),Japan",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612045476",
@@ -2208,23 +1892,6 @@
    ],
    "senior": false,
    "first_seen": "2026-12-19"
-  },
-  {
-   "id": 563774611787153,
-   "title": "SVP Investment Strategist",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774611787153",
-   "location": "Taipei, Taipei City, Taiwan",
-   "city": "Taipei",
-   "country": "Taiwan",
-   "region": "APAC",
-   "department": "",
-   "unit": "Intl Wealth & Premier Banking",
-   "posted": "2026-07-08",
-   "matched": [
-    "capital markets"
-   ],
-   "senior": false,
-   "first_seen": "2026-10-16"
   },
   {
    "id": 563774611751797,
@@ -2420,278 +2087,6 @@
     "capital markets"
    ],
    "senior": true,
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": 563774607744656,
-   "title": "Mortgage Service Officer / Senior Mortgage Service Officer - Hong Kong Business",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774607744656",
-   "location": "Kowloon City, Kowloon, Hong Kong",
-   "city": "Kowloon City",
-   "country": "Hong Kong",
-   "region": "APAC",
-   "department": "Branch and Retail Banking",
-   "unit": "HK Business",
-   "posted": "2025-10-17",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": 563774607745075,
-   "title": "Outreach Insurance Specialist - Hong Kong Business",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774607745075",
-   "location": "Kowloon City, Kowloon, Hong Kong",
-   "city": "Kowloon City",
-   "country": "Hong Kong",
-   "region": "APAC",
-   "department": "Branch and Retail Banking",
-   "unit": "HK Business",
-   "posted": "2025-10-17",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": 563774607744878,
-   "title": "Mortgage Specialist / Senior Mortgage Specialist -Hong Kong Business",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774607744878",
-   "location": "Shatin, New Territories, Hong Kong",
-   "city": "Shatin",
-   "country": "Hong Kong",
-   "region": "APAC",
-   "department": "Branch and Retail Banking",
-   "unit": "HK Business",
-   "posted": "2025-10-17",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": 563774607744853,
-   "title": "Mobile Insurance Specialist - Hong Kong Business \u8ca1\u52d9\u7b56\u5283\u526f\u7e3d\u88c1 , \u8d22\u5bcc\u7ba1\u7406\u53ca\u4e2a\u4eba\u94f6\u884c\u4e1a\u52a1",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774607744853",
-   "location": "Kowloon City, Kowloon, Hong Kong",
-   "city": "Kowloon City",
-   "country": "Hong Kong",
-   "region": "APAC",
-   "department": "Branch and Retail Banking",
-   "unit": "HK Business",
-   "posted": "2025-10-17",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": 563774607744477,
-   "title": "Assistant Manager, Wealth & Personal Banking - Contact Centre and Remote Channel",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774607744477",
-   "location": "Kowloon City, Kowloon, Hong Kong",
-   "city": "Kowloon City",
-   "country": "Hong Kong",
-   "region": "APAC",
-   "department": "Call Centre",
-   "unit": "HK Business",
-   "posted": "2025-10-17",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": 563774607744307,
-   "title": "Personal Banking Executive (Business Relationship), Premier - Contact Centre and Remote Channel",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774607744307",
-   "location": "Kowloon City, Kowloon, Hong Kong",
-   "city": "Kowloon City",
-   "country": "Hong Kong",
-   "region": "APAC",
-   "department": "Call Centre",
-   "unit": "HK Business",
-   "posted": "2025-10-17",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": 563774607725321,
-   "title": "Wealth Investment Product Expert \u6295\u8cc7\u9867\u554f - Hong Kong Business",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774607725321",
-   "location": "Kowloon City, Kowloon, Hong Kong",
-   "city": "Kowloon City",
-   "country": "Hong Kong",
-   "region": "APAC",
-   "department": "",
-   "unit": "HK Business",
-   "posted": "2025-10-16",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": 563774607725242,
-   "title": "Insurance Product Expert - Hong Kong Business",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774607725242",
-   "location": "Kowloon City, Kowloon, Hong Kong",
-   "city": "Kowloon City",
-   "country": "Hong Kong",
-   "region": "APAC",
-   "department": "",
-   "unit": "HK Business",
-   "posted": "2025-10-16",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": 563774607726960,
-   "title": "Personal Banking Executive, Premier Relationship - Contact Centre and Remote Channel",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774607726960",
-   "location": "Kowloon City, Kowloon, Hong Kong",
-   "city": "Kowloon City",
-   "country": "Hong Kong",
-   "region": "APAC",
-   "department": "",
-   "unit": "HK Business",
-   "posted": "2025-10-16",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": 563774607727107,
-   "title": "Premier Elite Relationship Manager - Hong Kong Business",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774607727107",
-   "location": "Tsuen Wan, New Territories, Hong Kong",
-   "city": "Tsuen Wan",
-   "country": "Hong Kong",
-   "region": "APAC",
-   "department": "Branch and Retail Banking",
-   "unit": "HK Business",
-   "posted": "2025-10-16",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": 563774607726906,
-   "title": "Branch Manager - Hong Kong Business",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774607726906",
-   "location": "Central, Hong Kong Island, Hong Kong",
-   "city": "Central",
-   "country": "Hong Kong",
-   "region": "APAC",
-   "department": "Branch and Retail Banking",
-   "unit": "HK Business",
-   "posted": "2025-10-16",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": 563774607726725,
-   "title": "Branch Sales Manager - Hong Kong Business",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774607726725",
-   "location": "Central, Hong Kong Island, Hong Kong",
-   "city": "Central",
-   "country": "Hong Kong",
-   "region": "APAC",
-   "department": "Branch and Retail Banking",
-   "unit": "HK Business",
-   "posted": "2025-10-16",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": 563774607726786,
-   "title": "Premier Elite Relationship Manager, International - HK Business",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774607726786",
-   "location": "Central, Hong Kong Island, Hong Kong",
-   "city": "Central",
-   "country": "Hong Kong",
-   "region": "APAC",
-   "department": "",
-   "unit": "HK Business",
-   "posted": "2025-10-16",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": 563774607725143,
-   "title": "Assistant Manager, HSBC Premier - Hong Kong Business",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774607725143",
-   "location": "Central, Hong Kong Island, Hong Kong",
-   "city": "Central",
-   "country": "Hong Kong",
-   "region": "APAC",
-   "department": "",
-   "unit": "HK Business",
-   "posted": "2025-10-16",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": 563774607709505,
-   "title": "Premier Relationship Manager, International - Hong Kong Business",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774607709505",
-   "location": "Tsim Sha Tsui, Kowloon, Hong Kong",
-   "city": "Tsim Sha Tsui",
-   "country": "Hong Kong",
-   "region": "APAC",
-   "department": "Branch and Retail Banking",
-   "unit": "HK Business",
-   "posted": "2025-10-15",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": 563774607706182,
-   "title": "Premier Relationship Manager - Hong Kong Business",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774607706182",
-   "location": "Central, Hong Kong Island, Hong Kong",
-   "city": "Central",
-   "country": "Hong Kong",
-   "region": "APAC",
-   "department": "Branch and Retail Banking",
-   "unit": "HK Business",
-   "posted": "2025-10-15",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
    "first_seen": "2026-10-16"
   }
  ]
