@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:49:55.744377+00:00",
+ "updated": "2027-01-02T01:50:05.140080+00:00",
  "source": "https://portal.careers.hsbc.com",
  "jobs": [
   {
@@ -508,40 +508,6 @@
    "first_seen": "2026-12-22"
   },
   {
-   "id": 563774612834653,
-   "title": "Senior Associate Payment Services",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612834653",
-   "location": "Mumbai, Maharashtra, India",
-   "city": "Mumbai",
-   "country": "India",
-   "region": "APAC",
-   "department": "Commercial Banking",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-12-17",
-   "matched": [
-    "Securities Services"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-19"
-  },
-  {
-   "id": 563774612834445,
-   "title": "Assistant Manager - Payment Services",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612834445",
-   "location": "Mumbai, Maharashtra, India",
-   "city": "Mumbai",
-   "country": "India",
-   "region": "APAC",
-   "department": "",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-12-17",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-19"
-  },
-  {
    "id": 563774612833778,
    "title": "Vice President ISV Transaction Management",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612833778",
@@ -646,23 +612,6 @@
    "first_seen": "2026-12-22"
   },
   {
-   "id": 563774612832495,
-   "title": "Vice President - Payment Services",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612832495",
-   "location": "Mumbai, Maharashtra, India",
-   "city": "Mumbai",
-   "country": "India",
-   "region": "APAC",
-   "department": "Commercial Banking",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-12-16",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-18"
-  },
-  {
    "id": 563774612849781,
    "title": "Vice President, Liquidity Sales ICG",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612849781",
@@ -696,23 +645,6 @@
    ],
    "senior": false,
    "first_seen": "2026-12-16"
-  },
-  {
-   "id": 563774612828664,
-   "title": "Audit Manager",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612828664",
-   "location": "Mumbai, Maharashtra, India",
-   "city": "Mumbai",
-   "country": "India",
-   "region": "APAC",
-   "department": "Audit",
-   "unit": "Internal Audit",
-   "posted": "2026-12-16",
-   "matched": [
-    "Securities Services"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-18"
   },
   {
    "id": 563774612830038,
@@ -1055,23 +987,6 @@
    ],
    "senior": false,
    "first_seen": "2026-12-24"
-  },
-  {
-   "id": 563774612797013,
-   "title": "Cost and Business Manager",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612797013",
-   "location": "New York, New York, United States",
-   "city": "New York",
-   "country": "United States",
-   "region": "Americas",
-   "department": "Legal",
-   "unit": "Legal",
-   "posted": "2026-12-08",
-   "matched": [
-    "COO"
-   ],
-   "senior": false,
-   "first_seen": "2026-12-12"
   },
   {
    "id": 563774612763062,
@@ -1613,23 +1528,6 @@
    "first_seen": "2026-12-15"
   },
   {
-   "id": 563774612391613,
-   "title": "Manager, Global Custody Tax Services - Tax Operations",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612391613",
-   "location": "Kowloon City, Kowloon, Hong Kong",
-   "city": "Kowloon City",
-   "country": "Hong Kong",
-   "region": "APAC",
-   "department": "Commercial Banking",
-   "unit": "Corp & Inst Banking",
-   "posted": "2026-10-02",
-   "matched": [
-    "custody"
-   ],
-   "senior": false,
-   "first_seen": "2026-11-17"
-  },
-  {
    "id": 563774612333472,
    "title": "Software Engineer",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612333472",
@@ -1664,6 +1562,24 @@
    ],
    "senior": false,
    "first_seen": "2026-12-24"
+  },
+  {
+   "id": 563774612313299,
+   "title": "Securities Services Tech - Senior Associate Director - AI Engineering Lead",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612313299",
+   "location": "Bangalore, Karnataka, India",
+   "city": "Bangalore",
+   "country": "India",
+   "region": "APAC",
+   "department": "Technology",
+   "unit": "GCIO",
+   "posted": "2026-09-21",
+   "matched": [
+    "Securities Services",
+    "digital assets"
+   ],
+   "senior": false,
+   "first_seen": "2027-01-02"
   },
   {
    "id": 563774612312822,
